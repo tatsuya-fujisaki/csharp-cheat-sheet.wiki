@@ -1,5 +1,5 @@
 # Markdowns
-* [NuGet.md](NuGet.md)
+* [NuGet.md](NuGet)
 * [AppDomain.md](Markdown/AppDomain.md)
 * [ClickOnce.md](Markdown/ClickOnce.md)
 * [EntityFramework.md](Markdown/EntityFramework.md)
