@@ -66,9 +66,6 @@ Environment.GetFolderPath(Environment.SpecialFolder.UserProfile)
 * [Environment Class](https://docs.microsoft.com/en-us/dotnet/api/system.environment)
 * [Environment.SpecialFolder Enum](https://docs.microsoft.com/en-us/dotnet/api/system.environment.specialfolder)
 
-# Regex
-* [Regular Expression Language - Quick Reference](https://docs.microsoft.com/dotnet/standard/base-types/regular-expression-language-quick-reference)
-
 # AssemblyInfo
 * [Assembly Versioning](https://docs.microsoft.com/dotnet/framework/app-domains/assembly-versioning)
 * Use "yyyy.m.d.*" as AssemblyVersion to automatically increment the revision number
