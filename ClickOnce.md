@@ -69,7 +69,7 @@ With a self-generated certificate (analogous to unregistered seals in Japan)|Fal
 With a CA(Certificate Authority)-verified certificate (analogous to registered seals in Japan)|True|True|True
 
 # ClickOnce VSTO app publishing and installation diagram
-![](../Resources/ClickOnceVSTOAppPublishInstall.png)
+![](https://raw.githubusercontent.com/tatsuya-fujisaki/csharp-cheat-sheet/master/Resources/ClickOnceVSTOAppPublishInstall.png)
 
 ## References 
 * [How to: Specify the Location Where End Users Will Install From](https://docs.microsoft.com/en-us/visualstudio/deployment/how-to-specify-the-location-where-end-users-will-install-from)
