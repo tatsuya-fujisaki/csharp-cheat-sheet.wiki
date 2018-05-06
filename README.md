@@ -1,10 +1,10 @@
 # Markdowns
-* [NuGet.md](NuGet)
-* [AppDomain.md](Markdown/AppDomain.md)
-* [ClickOnce.md](Markdown/ClickOnce.md)
-* [EntityFramework.md](Markdown/EntityFramework.md)
-* [Threading.md](Markdown/Threading.md)
-* [Word.md](Markdown/Word.md)
+* [[AppDomain|AppDomain]]
+* [[ClickOnce|ClickOnce]]
+* [[EntityFramework|EntityFramework]]
+* [[NuGet|NuGet]]
+* [[Threading|Threading]]
+* [[Word|Word]]
 
 # Best practices for settings
 * Project > `Properties` > `Build` > `Treat warnings as errors` > `All`
