@@ -97,7 +97,7 @@ When an exception occurs, `.pdb` shows a stack trace that tells which method of 
 * [-debug (C# Compiler Options)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/debug-compiler-option)
 
 # Collection decision tree
-![](Resources/CollectionDecisionTree.png)
+![](https://raw.githubusercontent.com/tatsuya-fujisaki/csharp-cheat-sheet/master/Resources/CollectionDecisionTree.png)
 
 # SortedDictionary vs SortedList performance comparison
 ||SortedDictionary|SortedList
