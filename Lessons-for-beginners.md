@@ -4,8 +4,6 @@
 
 **Recommended**
 ```csharp
-// Pseudo code
-
 GetEnvironment()
 {
   if(special-condition)
@@ -23,8 +21,6 @@ GetEnvironment()
 
 **Not recommended (topsy-turvy)**
 ```csharp
-// Pseudo code
-
 GetEnvironment()
 {
   if(special-case)
