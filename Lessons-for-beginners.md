@@ -33,7 +33,7 @@ GetEnvironment()
   {
     // For example,
     // if defining the word "DEV" somewhere is the condition to lead to a non-production environment,
-    // defining "Development" or "UAT" or not defining any word leads to the production environment.
+    // defining "DEVELOPMENT" or "UAT" or not defining any word leads to the production environment.
     return production;
   }
 }
