@@ -13,7 +13,7 @@ GetEnvironment()
   }
   else
   {
-    // general cases
+    // General cases
     return non-production;
   }
 }
