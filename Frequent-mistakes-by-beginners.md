@@ -1,5 +1,5 @@
 # Best practices
-* Make the production environment special.
+* Make production environment special.
 * Make non-production environments general.
 
 **Recommended**
