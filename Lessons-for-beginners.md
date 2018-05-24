@@ -4,6 +4,8 @@
 
 **Recommended**
 ```csharp
+/* pseudo code */
+
 GetEnvironment()
 {
   if(specific-condition)
@@ -21,6 +23,8 @@ GetEnvironment()
 
 **Not recommended (topsy-turvy)**
 ```csharp
+/* pseudo code */
+
 GetEnvironment()
 {
   if(specific-condition)
