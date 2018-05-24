@@ -10,10 +10,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
+    // Special
     return production;
   }
   else
   {
+    // General
     return non-production;
   }
 }
@@ -27,10 +29,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
+    // Special
     return non-production;
   }
   else
   {
+    // General
     return production;
   }
 }
