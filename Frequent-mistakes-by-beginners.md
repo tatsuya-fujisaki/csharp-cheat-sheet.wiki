@@ -6,7 +6,7 @@
 ```csharp
 GetEnvironment()
 {
-  if(special_condition)
+  if(specialCondition)
   {
     // Special case
     return production;
