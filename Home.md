@@ -5,7 +5,7 @@
 * [[NuGet|NuGet]]
 * [[Threading|Threading]]
 * [[Word|Word]]
-* [[Lessons for beginners||Lessons for beginners]]
+* [[Lessons for beginners|Lessons for beginners]]
 
 # Best practices for settings
 * Project > `Properties` > `Build` > `Treat warnings as errors` > `All`
