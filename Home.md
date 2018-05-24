@@ -48,8 +48,13 @@
 * Use log4net rather than EventSource and TraceSource though they are more modern approaches because EventSource is not handy and TraceSource cannot format timestamp and cannot roll log files.
 
 # Best practices for team development
-* Don't commit your code, which points to the production database, to a shared codebase.
-* Make your code default to one of non-production environments. Never default to the production environment.
+* Make your code newcomer-friendly.
+  * Write tests
+  * Be minimalistic
+    * Avoid configurations.
+    * Avoid decorations.
+    * Avoid minor third-party libraries because they go out of fashion quickly.
+  * Default to a non-production environment to prevent a new developer from accessing production, right out of the box.
 
 **Recommended**
 ```csharp
