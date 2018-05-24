@@ -1,6 +1,6 @@
 # Best practices
-* Make the production environment **special**.
-* Make non-production environments **general**.
+* Make the production environment *special.
+* Make non-production environments general.
 
 **Recommended**
 ```csharp
