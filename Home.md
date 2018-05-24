@@ -50,8 +50,8 @@
 # Best practices for team development
 * Don't commit your code, which points to the production database, to a shared codebase.
 * Be minimalistic
-  * Avoid decorations because they are no more than obstacles for your successors who only care about business logic.
-  * Avoid little-known third-party libraries because they go out of fashion quickly.
+  * Avoid decorations because inflated code worsens maintainability and testability for your next maintainers.
+  * Avoid minor third-party libraries because they go out of fashion quickly.
 
 **Recommended**
 ```csharp
