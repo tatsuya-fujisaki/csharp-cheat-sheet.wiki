@@ -1,6 +1,6 @@
-# How to decide between production and dev enviornments
-* Recommended ... Meeting a special condition leads to production environment.
-* Not recommended ... Meeting a special condition leads to dev environment.
+# How to decide between production and dev environments
+* **Recommended** ... Meeting a special condition leads to production environment.
+* **Not recommended** ... Failing to meet a special condition leads to production environment.
 
 **Recommended**
 ```csharp
@@ -10,12 +10,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
-    // Special case
+    // Special
     return production;
   }
   else
   {
-    // General cases
+    // General
     return non-production;
   }
 }
@@ -29,12 +29,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
-    // Special case
+    // Special
     return non-production;
   }
   else
   {
-    // General cases
+    // General
     return production;
   }
 }
