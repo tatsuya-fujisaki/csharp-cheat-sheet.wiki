@@ -1,4 +1,4 @@
-## How to switch between production and non-production environments
+### How to switch between production and non-production environments
 * **Recommended** ... Meeting a special condition leads to production environment.
 * **Not recommended** ... Failing to meet a special condition leads to production environment.
 
