@@ -48,8 +48,8 @@
 * Use log4net rather than EventSource and TraceSource though they are more modern approaches because EventSource is not handy and TraceSource cannot format timestamp and cannot roll log files.
 
 # Code health check for team development
-* Don't commit your code, which points to the production database, to a shared codebase.
-  * [Health check] If a newcomer builds and runs your source code right out of the box from a shared codebase, will it cause him to access a production database or publish the app to a production site? If so, fix it.
+* Don't commit your code, which points to the production database, to a shared repository.
+  * [Health check] If a newcomer builds and runs your source code right out of the box from a shared repository, will it cause him to access a production database or publish the app to a production site? If so, fix it.
 * Be minimalistic for your next maintainers' sake
   * Avoid unnecessary configurations.
   * Avoid unnecessary decorations.
