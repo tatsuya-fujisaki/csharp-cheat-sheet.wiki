@@ -8,10 +8,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
+    // Special case
     return production;
   }
   else
   {
+    // General cases
     return non-production;
   }
 }
@@ -23,10 +25,12 @@ GetEnvironment()
 {
   if(specific-condition)
   {
+    // Special case
     return non-production;
   }
   else
   {
+    // General cases
     return production;
   }
 }
