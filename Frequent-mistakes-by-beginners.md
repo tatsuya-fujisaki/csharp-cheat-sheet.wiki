@@ -4,8 +4,6 @@
 
 **Recommended**
 ```csharp
-/* preudo code */
-
 GetEnvironment()
 {
   if(special-condition)
