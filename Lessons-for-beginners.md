@@ -1,6 +1,6 @@
 ### How to switch between production and non-production environments
 * **Recommended** ... Satisfying a specific condition leads to the production environment.
-* :skull: **Not recommended** ... Failing to satisfy a specific condition leads to the production environment.
+* **Not recommended** ... Failing to satisfy a specific condition leads to the production environment.
 
 **Recommended**
 ```csharp
@@ -19,7 +19,7 @@ GetEnvironment()
 }
 ```
 
-:skull: **Not recommended**
+**Not recommended**
 ```csharp
 /* pseudo code */
 
