@@ -8,7 +8,7 @@ GetEnvironment()
 {
   if(special-condition)
   {
-    // The special case
+    // Special case
     return production;
   }
   else
@@ -25,7 +25,7 @@ GetEnvironment()
 {
   if(special-case)
   {
-    // The special case
+    // Special case
     return dev;
   }
   else
