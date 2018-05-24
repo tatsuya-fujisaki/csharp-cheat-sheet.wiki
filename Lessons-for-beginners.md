@@ -1,6 +1,6 @@
 ### How to switch between production and non-production environments
-* **Recommended** ... Satisfying a special condition leads to production environment.
-* **Not recommended** ... Failing to satisfy a special condition leads to production environment.
+* **Recommended** ... Satisfying a specific condition leads to production environment.
+* **Not recommended** ... Failing to satisfy a specific condition leads to production environment.
 
 **Recommended**
 ```csharp
