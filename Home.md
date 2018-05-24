@@ -49,7 +49,7 @@
 
 # Code health check for team development
 * Don't commit your code, which points to the production database, to a shared codebase.
-  * [Health check] If a newcomer builds and runs your source code right out of the box from a shared codebase, will it cause him to access a production database or publish it to a production site? If so, fix it.
+  * [Health check] If a newcomer builds and runs your source code right out of the box from a shared codebase, will it cause him to access a production database or publish the app to a production site? If so, fix it.
 * Be minimalistic for your next maintainers' sake
   * Avoid unnecessary configurations.
   * Avoid unnecessary decorations.
@@ -154,7 +154,7 @@ ContainsKey(key)|O(log n)|O(n)
 ContainsValue(value)|O(n)|O(n)
 Memory|More|Less
 
-# How to troubleshoot an error occuring when you try to insert/update/delete a record using Entity Framework 6
+# How to troubleshoot an error occurring when you try to insert/update/delete a record using Entity Framework 6
 1. Add a primary key to the table.
 2. Delete and create the table in the Entity Framework designer because the designer does not automatically get updated.
 
