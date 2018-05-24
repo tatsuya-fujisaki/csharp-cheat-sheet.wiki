@@ -1,6 +1,6 @@
-# Best practices
-* Make production environment special.
-* Make non-production environments general.
+# How to decide between production and dev enviornments
+* Recommended ... Meeting a special condition leads to production environment.
+* Not recommended ... Meeting a special condition leads to dev environment.
 
 **Recommended**
 ```csharp
