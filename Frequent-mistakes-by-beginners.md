@@ -4,17 +4,19 @@
 
 **Recommended**
 ```csharp
+/* preudo code */
+
 GetEnvironment()
 {
-  if(specialCondition)
+  if(special-condition)
   {
-    // Special case
+    /* special case */
     return production;
   }
   else
   {
-    // General cases
-    return nonProduction;
+    /* general case */
+    return non-production;
   }
 }
 ```
@@ -23,14 +25,14 @@ GetEnvironment()
 ```csharp
 GetEnvironment()
 {
-  if(specialCase)
+  if(special-case)
   {
-    // Special case
-    return nonProduction;
+    /* special case */
+    return non-production;
   }
   else
   {
-    // General cases
+    /* general case */
     return production;
   }
 }
