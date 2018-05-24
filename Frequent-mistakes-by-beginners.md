@@ -19,7 +19,7 @@ GetEnvironment()
 }
 ```
 
-**[DANGEROUS] Not recommended**
+**[DANGEROUS] topsy-turvy way **
 ```csharp
 GetEnvironment()
 {
