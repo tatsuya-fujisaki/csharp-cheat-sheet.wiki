@@ -1,6 +1,6 @@
 # Best practices
-* Make production environment special.
-* Make dev environments general.
+* Make the production environment special.
+* Make non-production environments general.
 
 **Recommended**
 ```csharp
@@ -14,7 +14,7 @@ GetEnvironment()
   else
   {
     // General cases
-    return dev;
+    return non-production;
   }
 }
 ```
@@ -26,7 +26,7 @@ GetEnvironment()
   if(special-case)
   {
     // Special case
-    return dev;
+    return non-production;
   }
   else
   {
