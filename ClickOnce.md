@@ -3,7 +3,7 @@
 ## Publishing Folder Location
 * Required
 * Where a ClickOnce app is generated.
-* The Publish URL will not be inserted into the manifest, so it is safe to specify a temporary directory as Publish URL.
+* The Publish URL will not be inserted into the manifest, so it is safe to specify a temporary directory as Publishing Folder Location
 
 ## Installation Folder URL
 * Optional but required if the application needs to be updated and users cannot access the Publish URL.
