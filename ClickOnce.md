@@ -1,15 +1,15 @@
-# Publish URL and Install URL
+# Publishing Folder Location and Installation Folder URL
 
-## Publish URL
+## Publishing Folder Location
 * Required
 * Where a ClickOnce app is generated.
 * The Publish URL will not be inserted into the manifest, so it is safe to specify a temporary directory as Publish URL.
 
-## Install URL
+## Installation Folder URL
 * Optional but required if the application needs to be updated and users cannot access the Publish URL.
 * Where users automatically check the update of their installed ClickOnce application.
 
-## When Install URL is required
+## When Installation Folder URL is required
 1. Let's say you deploy your ClickOnce application in your local folder, and then move it to a web server at "\\example.com\ClickOnceApplication1"
 2. If users can access "\\example.com\ClickOnceApplication1", the Install URL can be omitted because users can get the update from the UNC path.
 3. If users cannot access "\\example.com\ClickOnceApplication1" as the SMB port (TCP/445) is closed for them but can access it via the HTTP port (TCP/80), the HTTP URL such as "http://example.com/ClickOnceApplication1" needs to be set in the Install URL.
