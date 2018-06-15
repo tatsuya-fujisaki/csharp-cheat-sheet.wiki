@@ -1,7 +1,7 @@
 # Markdowns
 * [[AppDomain|AppDomain]]
 * [[ClickOnce|ClickOnce]]
-* [[EntityFramework|EntityFramework]]
+* [[EntityFramework and ADO.NET|EntityFramework and ADO.NET]]
 * [[LDAP|LDAP]]
 * [[NuGet|NuGet]]
 * [[Threading|Threading]]
