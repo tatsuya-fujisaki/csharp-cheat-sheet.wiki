@@ -48,3 +48,4 @@ static void UpdateColumn1(DbContext1 dc, Table1 record, string s)
 
 # Refeferences
 * https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/connection-string-syntax
+* https://docs.microsoft.com/en-us/sql/relational-databases/native-client/applications/using-ado-with-sql-server-native-client
