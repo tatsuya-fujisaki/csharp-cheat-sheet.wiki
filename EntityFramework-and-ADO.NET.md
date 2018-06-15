@@ -47,5 +47,7 @@ static void UpdateColumn1(DbContext1 dc, Table1 record, string s)
 ```
 
 # References
+## Connection string syntax
 * https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/connection-string-syntax
+* https://docs.microsoft.com/en-us/sql/ado/guide/appendixes/microsoft-ole-db-provider-for-sql-server
 * https://docs.microsoft.com/en-us/sql/relational-databases/native-client/applications/using-ado-with-sql-server-native-client
