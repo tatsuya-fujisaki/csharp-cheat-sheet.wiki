@@ -45,3 +45,6 @@ static void UpdateColumn1(DbContext1 dc, Table1 record, string s)
     dc.SaveChanges();
 }
 ```
+
+# Refeferences
+* https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/connection-string-syntax
