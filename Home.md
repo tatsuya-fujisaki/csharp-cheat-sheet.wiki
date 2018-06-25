@@ -155,10 +155,6 @@ ContainsKey(key)|O(log n)|O(n)
 ContainsValue(value)|O(n)|O(n)
 Memory|More|Less
 
-# How to troubleshoot an error occurring when you try to insert/update/delete a record using Entity Framework 6
-1. Add a primary key to the table.
-2. Delete and create the table in the Entity Framework designer because the designer does not automatically get updated.
-
 # References
 * [Keyboard Shortcuts](https://msdn.microsoft.com/en-us/library/da5kh0wa.aspx)
 * [C# Code Snippets](https://docs.microsoft.com/en-us/visualstudio/ide/visual-csharp-code-snippets)
