@@ -46,6 +46,10 @@ static void UpdateColumn1(DbContext1 dc, Table1 record, string s)
 }
 ```
 
+# How to troubleshoot an error occurring when you try to insert/update/delete a record using Entity Framework 6
+1. Add a primary key to the table.
+2. Delete and create the table in the Entity Framework designer because the designer does not automatically get updated.
+
 # References
 ## Connection string syntax
 * https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/connection-string-syntax
