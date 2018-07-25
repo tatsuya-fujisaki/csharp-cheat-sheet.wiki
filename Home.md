@@ -128,11 +128,10 @@ Debug.WriteLine(var1, System.Reflection.MethodBase.GetCurrentMethod().Name);
 Debug.WriteLine(var1, nameof(var1));
 ```
 
-## `-debug:full` and `-debug:pdbonly`
-### Benefit of `pdbonly` in release mode
+## A benefit of `pdbonly` in release mode
 When an exception occurs, `.pdb` shows a stack trace that tells which method of which class on which line of which file failed. However, some of the info is lost if optimized.
 
-### Difference between `full` has and `pdbonly`
+## Difference between `full` and `pdbonly`
 ||Shows stack trace when exception occurs|Can attach debugger|Impact on performance|
 |---|---|---|---|
 |`full`|True|True|True|
@@ -140,7 +139,7 @@ When an exception occurs, `.pdb` shows a stack trace that tells which method of 
 
 ## How to debug a child process
 1. Install `Microsoft Child Process Debugging Power Tool`
-2. Have two projects in the same solution.
+2. Have a project for a parent process and a project for a child process in the same solution.
 3. Start Visual Studio 2017 > Menu bar > `Debug` > `Other Debug Targets` > `Child Process Debugging Settings` > `Enable child process debugging` > Check
 4. Open `Properties` of a parent project > `Debug` > `Enable native code debugging` > Check
 4. Set a breakpoint in source code of a child process
