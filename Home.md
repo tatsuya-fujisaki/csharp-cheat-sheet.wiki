@@ -142,7 +142,7 @@ When an exception occurs, `.pdb` shows a stack trace that tells which method of 
 2. Have a project for a parent process and a project for a child process in the same solution.
 3. Start Visual Studio 2017 > Menu bar > `Debug` > `Other Debug Targets` > `Child Process Debugging Settings` > `Enable child process debugging` > Check
 4. Open `Properties` of a parent project > `Debug` > `Enable native code debugging` > Check
-4. Set a breakpoint in source code of a child process
+4. Set a breakpoint somewhere in the child project
 5. Run the parent project
 
 ### References
