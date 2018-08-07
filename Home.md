@@ -141,14 +141,14 @@ When an exception occurs, `.pdb` shows a stack trace that tells which method of 
 1. Install `Microsoft Child Process Debugging Power Tool`
 2. Start Visual Studio 2017 > Menu bar > `Debug` > `Other Debug Targets` > `Child Process Debugging Settings` > `Enable child process debugging` > Check
 3. Open the solution of a child project in Visual Studio
-  1. Open `Properties` of the child project > `Build` > `Advanced` > `Full` or `Pdb-only`
-  2. Open `Properties` of the child project > `Build` > `Optimize code` > Uncheck
-  3. Build the child project to create the child `.exe`
+    1. Open `Properties` of the child project > `Build` > `Advanced` > `Full` or `Pdb-only`
+    2. Open `Properties` of the child project > `Build` > `Optimize code` > Uncheck
+    3. Build the child project to create the child .exe
 4. Open the solution of a parent project in Visual Studio
-  1. Open `Properties` of the parent project > `Debug` > `Enable native code debugging` > Check
-  2. Ensure that the parent project calls the child `.exe`
-  3. Open a source file of the child process within the same Visual Studio and set a breakpoint
-  4. Run the parent project
+    1. Open `Properties` of the parent project > `Debug` > `Enable native code debugging` > Check
+    2. Write in the parent project to call the child .exe
+    3. Open a source file of the child .exe within the same Visual Studio and set a breakpoint in it
+    4. Run the parent project
 
 ## References
 * [-debug (C# Compiler Options)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/debug-compiler-option)
