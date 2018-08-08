@@ -1,3 +1,8 @@
+# Where ClickOnce apps are installed
+```batch
+%LOCALAPPDATA%\Apps\2.0
+```
+
 # Publishing Folder Location and Installation Folder URL
 
 ## Publishing Folder Location
